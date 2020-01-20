@@ -12,3 +12,5 @@
 * [Getting Started with OBD-II](https://learn.sparkfun.com/tutorials/getting-started-with-obd-ii?_ga=2.165079871.1202280833.1579082478-498259229.1579082478)
 * [Cars, Bikes and Trucks Diagnostic Interfaces pinouts](https://pinoutguide.com/CarElectronics/)
 * [OBD-II PIDs](https://en.wikipedia.org/wiki/OBD-II_PIDs)
+* [What is OBD ? [FR]](https://www.outilsobdfacile.fr/presentation-de-l-obd.php)
+* [On-board diagnostics](https://en.wikipedia.org/wiki/On-board_diagnostics#EOBD)
