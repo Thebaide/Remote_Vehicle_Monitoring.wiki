@@ -16,8 +16,10 @@ With Euro V and Euro VI emission standards, EOBD emission thresholds are lower t
 # ISO 15765 CAN
 The OBD-II standard supports multiple communication protocols. For this project, we confused our attention on the ISO 15765 CAN protocol since this protocol is the one that will ultimately be used by all vehicles. Furthermore, this protocol is the one that offers the most speed and flexibility.
 
-pin 6: CAN High
-pin 14: CAN Low
+| Pin number  | CAN pin |
+| ------------- | ------------- |
+| pin 6  | CAN High  |
+| pin 14  | CAN Low  |
 
 # CAN protocol
 The CAN protocol was developed by Bosch for automotive and industrial control. Unlike other OBD protocols, variants are widely used outside of the automotive industry. 
