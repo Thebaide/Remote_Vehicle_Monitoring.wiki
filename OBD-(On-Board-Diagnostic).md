@@ -1,3 +1,3 @@
-# What is OBD-II ?
+# What is OBD ?
 
 The OBD standard (for On Board Diagnostic) was initially implemented by the CARB (Californian Air Resources Board) to control vehicles's pollutant emissions. The arrival of electronic control units (ECU) and their associated sensors has enabled vehicles to reduce their pollutant emissions. The OBD, as such, stipulates that the vehicle must, throughout its lifetime, continuously monitor the proper functioning of the engine.
