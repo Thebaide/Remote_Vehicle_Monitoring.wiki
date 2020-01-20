@@ -21,8 +21,8 @@ The OBD-II standard supports multiple communication protocols. For this project,
 | pin 14  | CAN Low  |
 
 # CAN protocol
-The CAN protocol was developed by Bosch for automotive and industrial control. Unlike other OBD protocols, variants are widely used outside of the automotive industry.
+The CAN protocol was developed by Bosch for automotive and industrial control. Unlike other OBD protocols, variants are widely used outside of the automotive industry. Thus many microcontrollers embed this protocol.
 It enables the sending of small messages by using an approach known as multiplexing, and which consists in connecting to the same cable (a bus) a large number of computers which will therefore communicate in turn.
 Access to the CAN data bus follows the CSMA Technique (listening to each station before speaking ; no speaking tour ; collision resolution by priority).
-Note that many microcontrollers embed this protocol.
+
 
