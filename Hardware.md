@@ -9,10 +9,13 @@ It's more of a POC (Prove Of Concept) version than a final version.
 | ------------- | ------------- | ------------- |
 | Processing unit  | NUCLEO-L476RG  |STMicroelectronics|
 | OBD-II interface  | CAN-BUS Shield  |SparkFun |
-| Connector  | OBD-II to DB9 Cable  |SparkFun |
 | RF module  | LTE CAT M1/NB-IoT Shield  |SparkFun |
+| Connector  | OBD-II to DB9 Cable  |SparkFun |
 
-**ADD ELEMENT IMAGES HERE**
+![](https://github.com/Thebaide/Remote_Vehicle_Monitoring/blob/master/.Wiki/NUCLEO-L476RG.png)
+![](https://github.com/Thebaide/Remote_Vehicle_Monitoring/blob/master/.Wiki/CAN-BUS%20Shield.png)
+![](https://github.com/Thebaide/Remote_Vehicle_Monitoring/blob/master/.Wiki/LTE_CAT_M1_NB-IoT_Shield.png)
+![](https://github.com/Thebaide/Remote_Vehicle_Monitoring/blob/master/.Wiki/OBD-II%20to%20DB9%20Cable.png)
 
 Note that the Nucleo board is Arduino pin compatible.\
 The CAN-BUS shield is intended to work with an arduino Uno. The Arduino Uno board does not come with a CAN controller.
