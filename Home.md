@@ -14,3 +14,4 @@
 * [OBD-II PIDs](https://en.wikipedia.org/wiki/OBD-II_PIDs)
 * [What is OBD ? [FR]](https://www.outilsobdfacile.fr/presentation-de-l-obd.php)
 * [On-board diagnostics](https://en.wikipedia.org/wiki/On-board_diagnostics#EOBD)
+* [OBD-II explained - A simple intro](https://www.csselectronics.com/screen/page/simple-intro-obd2-explained/language/en)
