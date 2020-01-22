@@ -13,7 +13,7 @@ The OBD-II interface allows the reading of standardized _Diagnostic Trouble Code
 The technical implementation of EOBD is essentially the same as OBD-II, with the same SAE J1962 diagnostic link connector and signal protocols being used.
 
 # ISO 15765 CAN
-The OBD-II standard supports multiple communication protocols. For this project, we confused our attention on the ISO 15765 CAN protocol since this protocol is the one that will ultimately be used by all vehicles. Furthermore, this protocol is the one that offers the most speed and flexibility.
+The OBD-II standard supports multiple communication protocols. For this project, we focused our attention on the ISO 15765 CAN protocol since this protocol is the one that will ultimately be used by all vehicles. Furthermore, this protocol is the one that offers the most speed and flexibility.
 
 | Pin number  | CAN pin |
 | ------------- | ------------- |
