@@ -17,13 +17,13 @@ It's more of a POC (Prove Of Concept) version than a final version.
 ![](https://github.com/Thebaide/Remote_Vehicle_Monitoring/blob/master/.Wiki/LTE_CAT_M1_NB-IoT_Shield.png)
 ![](https://github.com/Thebaide/Remote_Vehicle_Monitoring/blob/master/.Wiki/OBD-II%20to%20DB9%20Cable.png)
 
-Note that the Nucleo board is Arduino pin compatible.
+Note that the Nucleo board is pin compatible with Arduino.
 
-The CAN-BUS shield is intended to work with an arduino Uno. The Arduino Uno board does not come with a CAN controller.
+The CAN-BUS shield is intended to work with an Arduino Uno. The Arduino Uno board does not come with a CAN controller.
 That why the shield contains the MCP2515 SPI to CAN controller. But since we are using a Nucleo board which internally embeds a CAN controller, we don't need this component. We just need the MCP2551 CAN transceiver.\
 Thus we can get rid of the MCP2515 by desoldering it.
 
-Care should be taken regarding the connector of te CAN-BUS shield. it does not use an OB-II connector. Thus an adapter cable is needed (OBD-II to DB9 Cable).
+Care should be taken regarding the connections of the CAN-BUS shield. it does not use an OB-II connector. Thus an adapter cable is needed (OBD-II to DB9 Cable).
 
 **ADD CAN-BUS SHIELD SCHEMATIC HERE**
 
