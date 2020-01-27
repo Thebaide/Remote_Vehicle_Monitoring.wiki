@@ -2,7 +2,7 @@
 
 ## 1st Version
 
-The hardware version v1 of the system is mainly composed of off-the-shelf elements, thus enabling fast prototyping.
+The first version of the system is mainly composed of off-the-shelf elements, thus enabling fast prototyping.
 It's more of a POC (Prove Of Concept) version than a final version.
 
 | Element type  | selected element | supplier |
