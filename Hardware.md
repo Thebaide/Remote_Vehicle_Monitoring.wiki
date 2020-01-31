@@ -4,7 +4,7 @@
 
 The first version of the system is mainly composed of off-the-shelf elements, thus enabling fast prototyping.
 It's more of a POC (Prove Of Concept) version than a final version.\
-Later versions will aim to refine the design to make it more compact and less costly.
+Later versions will aim to refine the design in order to make it more compact and less costly.
 
 | Element type  | selected element | supplier |
 | ------------- | ------------- | ------------- |
