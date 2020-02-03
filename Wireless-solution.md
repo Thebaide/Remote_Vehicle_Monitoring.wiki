@@ -14,8 +14,8 @@ The 1% duty cycle is quite militating and the data rate itself is not very high.
 Furthermore, some networks limit the number of uplink/downlink that can be sent per day. \
 For instance, TTN’s public community follows a Fair Access Policy that limits the uplink airtime to 30 seconds per day per node and the downlink messages to 10 messages per day per node.
 
-In a worst case scenario, let's say that we want to transmit a 50 bytes payload every 100 ms.\
-This is clearly no feasible with this kind of limitations. Thus LoRa cannot be used for this project.
+Let's say that we want to transmit a 50 bytes payload every 100 ms (worst case scenario).\
+This is clearly no feasible with this kind of limitations. Thus LoRa does not seem to be the right solution for this project.
 
 ## LTE
-On the other end, ... **[TO COMPLETE]**
+On the other end, The LTE/4G cellular network provides us with constant broadband coverage. 
