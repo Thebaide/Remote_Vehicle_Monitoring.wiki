@@ -8,6 +8,6 @@ It integrates STM32CubeMX, which is a graphical configuration tool (pin settings
 
 The firmware should integrate a bootloader for FOTA (Firmware Over The Air) upgrade.\
 Since the firmware does not require a lot of multitasking, the use of an embedded operation system is not mandatory.\
-However, the firmware could implement time management functions and task management functions.
+However, the firmware could implement time management functions and event management functions.
 
 
