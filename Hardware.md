@@ -10,8 +10,8 @@ Later versions will aim to refine the design in order to make it more compact an
 | ------------- | ------------- | ------------- |
 | Processing unit  | NUCLEO-L476RG  |STMicroelectronics|
 | OBD-II interface  | CAN-BUS Shield  |SparkFun |
-| RF module  | LTE-M or LoRa (not selected yet...) ||
 | Connector  | OBD-II to DB9 Cable  |SparkFun |
+| RF module  | LTE CAT M1/NB-IoT Shield |SparkFun |
 
 ![](https://github.com/Thebaide/Remote_Vehicle_Monitoring/blob/master/.Wiki/NUCLEO-L476RG.png)
 ![](https://github.com/Thebaide/Remote_Vehicle_Monitoring/blob/master/.Wiki/CAN-BUS%20Shield.png)
