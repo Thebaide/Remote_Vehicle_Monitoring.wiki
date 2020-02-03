@@ -18,4 +18,5 @@ Let's say that we want to transmit a 50 bytes payload every 100 ms (worst case s
 This is clearly no feasible with this kind of limitations. Thus LoRa does not seem to be the right solution for this project.
 
 ## LTE
-On the other end, The LTE/4G cellular network provides us with constant broadband coverage. 
+On the other end, The LTE/4G cellular network provides us with constant broadband coverage.\
+**[TO_COMPLETE]**
