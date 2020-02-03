@@ -8,6 +8,7 @@
 
 # Wiki content
 * [OBD (On Board Diagnostic)](https://github.com/Thebaide/Remote_Vehicle_Monitoring/wiki/OBD-(On-Board-Diagnostic))
+* [Wireless solution](https://github.com/Thebaide/Remote_Vehicle_Monitoring/wiki/Wireless-solution)
 * [Hardware](https://github.com/Thebaide/Remote_Vehicle_Monitoring/wiki/Hardware)
 * [Software](https://github.com/Thebaide/Remote_Vehicle_Monitoring/wiki/Software)
 * [Test](https://github.com/Thebaide/Remote_Vehicle_Monitoring/wiki/Test)
