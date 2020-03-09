@@ -15,7 +15,7 @@ Later versions will aim to refine the design in order to make it more compact an
 
 ![](https://github.com/Thebaide/Remote_Vehicle_Monitoring/blob/master/.Wiki/NUCLEO-L476RG.png)
 ![](https://github.com/Thebaide/Remote_Vehicle_Monitoring/blob/master/.Wiki/CAN-BUS%20Shield.png)
-![](https://github.com/Thebaide/Remote_Vehicle_Monitoring/blob/master/.Wiki/LTE_CAT_M1_NB-IoT_Shield.png)
+**[TO_COMPLETE]**
 ![](https://github.com/Thebaide/Remote_Vehicle_Monitoring/blob/master/.Wiki/OBD-II%20to%20DB9%20Cable.png)
 
 Note that the Nucleo board is pin compatible with Arduino.
