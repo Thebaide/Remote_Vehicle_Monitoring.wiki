@@ -26,8 +26,8 @@ Thus we can get rid of the MCP2515 by desoldering it.
 
 Care should be taken regarding the connections of the CAN-BUS shield. it does not use an OB-II connector. Thus an adapter cable is needed (OBD-II to DB9 Cable).
 
-**ADD CAN-BUS SHIELD SCHEMATIC HERE**
+**[ADD CAN-BUS SHIELD SCHEMATIC HERE]**
 
-**ADD CAN-BUS SHIELD IMAGE HERE - MCP2515 DESOLDERED & CAN_RXD/CAN_TXD SIGNALS REDIRECTED**
+**[ADD CAN-BUS SHIELD IMAGE HERE - MCP2515 DESOLDERED & CAN_RXD/CAN_TXD SIGNALS REDIRECTED]**
 
 
