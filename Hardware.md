@@ -21,7 +21,7 @@ Later versions will aim to refine the design in order to make it more compact an
 Note that the Nucleo board is pin compatible with Arduino.
 
 The CAN-BUS shield is intended to work with an Arduino Uno. The Arduino Uno board does not come with a CAN controller.
-That why the shield contains the MCP2515 SPI to CAN controller. But since we are using a Nucleo board which internally embeds a CAN controller, we don't need this component. We just need the MCP2551 CAN transceiver.\
+That why the shield contains the MCP2515 CAN controller. But since we are using a Nucleo board which internally embeds a CAN controller, we don't need this component. We just need the MCP2551 CAN transceiver.\
 Thus we can get rid of the MCP2515 by desoldering it.
 
 Care should be taken regarding the connections of the CAN-BUS shield. it does not use an OB-II connector. Thus an adapter cable is needed (OBD-II to DB9 Cable).
